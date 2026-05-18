@@ -1,5 +1,4 @@
-<h1 align="center">Youssef</h1>
-<p align="center">ML Researcher · Robotics Engineer · Engineering Student — Alexandria, Egypt</p>
+<p align="center">ML Researcher · MIA robotics team electrical engineer  · Engineering Student — Alexandria, Egypt</p>
 
 ---
 
