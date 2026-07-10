@@ -25,7 +25,7 @@ Supervised by Dr. Bassem Mokhtar
 - Built a multi-objective Pareto inverse design optimizer targeting PVDF-based energy harvesters
 - Paper accepted → **Elsevier's *Computational Materials Science***
 
-**🤖 Robotics Technical Member** — MIA Ground Team *(Jul 2025 – Present)*  
+**🤖 Robotics Technical Member** — MIA Ground Team *(Jul 2025 – Jul 2026)*  
 ABU Robocon & MATE ROV Egypt — *1st place, Explorer class, MATE ROV Egypt 2024*
 
 - Built classical CV pipelines and fine-tuned YOLO models on custom datasets for autonomous decision-making
