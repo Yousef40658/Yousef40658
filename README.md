@@ -64,6 +64,3 @@ Alexandria University · 2023 – 2028 · **CGPA: 3.89**
 - 🇩🇪 Learning German (A2) — targeting AI/software engineering roles in Europe
 - 📖 Deepening foundations in **LLMs, Transformers, and Agentic AI**
 
----
-
-<p align="center"><i>I build things end-to-end — from the circuit board to the model.</i></p>
