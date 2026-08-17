@@ -54,7 +54,7 @@ ABU Robocon & MATE ROV Egypt — *1st place, Explorer class, MATE ROV Egypt 2024
 ## Education
 
 **B.Sc. Electronics & Communications Engineering**  
-Alexandria University · 2023 – 2028 · **CGPA: 3.89**
+Alexandria University · 2023 – 2028 · **CGPA: 3.91**
 
 ---
 
