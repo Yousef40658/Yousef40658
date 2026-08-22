@@ -26,7 +26,7 @@ Supervised by Dr. Bassem Mokhtar
 - Paper accepted → **Elsevier's *Computational Materials Science***
 
 **🤖 Robotics Technical Member** — MIA Ground Team *(Jul 2025 – Jul 2026)*  
-ABU Robocon & MATE ROV Egypt — *1st place, Explorer class, MATE ROV Egypt 2024*
+
 
 - Built classical CV pipelines and fine-tuned YOLO models on custom datasets for autonomous decision-making
 - Implemented SLAM-based localization using LiDAR + AMCL for mapping and exploration
